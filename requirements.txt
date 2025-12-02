@@ -1,0 +1,4 @@
+pyaudio
+openwakeword
+numpy
+tflite-runtime
